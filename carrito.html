@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi carrito de compras | Vinyl Vibe</title>
+    <meta name="description" content="Revisa tus productos seleccionados, administra las cantidades y consulta el total de tu compra de vinilos, CDs y ediciones especiales en Vinyl Vibe.">
+    <meta name="author" content="Vinyl Vibe">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+    <header>
+        <div class="menu navbar navbar-expand-lg">
+            <h1>
+                <img src="imagen/logo-2.png" alt="Logo Vinyl Vibe">
+                Vinyl Vibe
+            </h1>
+
+            <button class="navbar-toggler" type="button"
+                 data-bs-toggle="collapse"
+                 data-bs-target="#menuVinyl"
+                 aria-controls="menuVinyl"
+                 aria-expanded="false"
+                 aria-label="Abrir menú">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <nav class="collapse navbar-collapse" id="menuVinyl">
+                <a href="Inditex.html">Inicio</a>
+                <a href="catalogo.html">Catálogo</a>
+                <a href="coleccion.html">Mi colección ♡</a>
+                <a href="Inditex.html#Nosotros">Nosotros</a>
+                <a href="contacto.html">Contacto</a>
+                <a href="carrito.html">Mi carrito 🛒</a>
+            </nav>
+        </div>
+
+    </header>
+    <main>
+
+    
+        <section class="hero-carrito">
+    
+            <h2>Tu música, tu mundo.</h2>
+    
+            <p>Estás a un paso de encontrar tu próximo sonido favorito.</p>
+    
+        </section>
+    
+        <section id="carrito">
+            <h2>Mi carrito 🛒</h2>
+            <p>Tu próxima obsesión musical está cada vez más cerca.</p>
+            <div class="row g-4">
+                <div class="col-12 col-lg-8">
+                    <h3>Mis productos</h3>
+                    <div id="productos-carrito"></div>
+                    <a href="catalogo.html" class="seguir-comprando">
+                        ← Seguir explorando música
+                    </a>
+                </div>
+                <div class="col-12 col-lg-4">
+                    <div class="resumen-carrito">
+                        <h3>Resumen de compra</h3>
+                        <div class="d-flex justify-content-between">
+                            <p>Productos:</p>
+                            <p id="total-productos">0</p>
+                        </div>
+                        <div class="d-flex justify-content-between">
+                            <p>Subtotal:</p>
+                            <p id="subtotal">$0 MXN</p>
+                        </div>
+                        <div class="d-flex justify-content-between">
+                            <p>Envío:</p>
+                            <p>Por calcular</p>
+                        </div>
+                        <hr>
+                        <h4>Total de productos:</h4>
+                        <h2 id="total-carrito">$0 MXN</h2>
+                        <button type="button" class="btn w-100" id="boton-paypal" data-bs-toggle="modal" data-bs-target="#modalPayPal">
+                         PayPal
+                        </button>
+                        <p class="mensaje-carrito">
+                            Tu próximo sonido favorito te espera ♡
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <div class="modal fade" id="modalPayPal" tabindex="-1" aria-labelledby="tituloPayPal" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3 class="modal-title" id="tituloPayPal">Finaliza tu compra ♡</h3>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>    
+                </div>
+
+                <div class="modal-body text-center">
+                    <h2>PayPal</h2>
+                    <p>Has seleccionado PayPal como método de pago.</p>
+                    <p>Podrás acceder directamente a su plataforma oficial.</p>
+                    <p class="aviso-pago">Actualmente estamos en fase de demostración. No se realizarán cargos ni se solicitarán datos bancarios en Vinyl Vibe.</p>   
+                </div>
+
+                <div class="modal-footer">
+                    <button type="button" class="btn" data-bs-dismiss="modal">Cancelar</button>
+                    <a href="https://www.paypal.com/mx/home" target="_blank" rel="noopener noreferrer" class="btn enlace-paypal">Ir a PayPal</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="row g-4">
+            <div class="col-12 col-md-4">
+                <h3 class="marca-footer">
+                    <img src="imagen/logo-2.png" alt="Logo Vinyl Vibe">
+                    Vinyl Vibe
+                </h3>
+                <p>Find your vibe, feel the music.</p>
+                <p>Un espacio donde la música y las emociones se encuentran.</p>    
+            </div>
+
+            <div class="col-12 col-md-4">
+                <h3>Explora</h3>
+                <div class="d-flex flex-column">
+                    <a href="Inditex.html">Inicio</a>
+                    <a href="catalogo.html">Catálogo</a>
+                    <a href="coleccion.html">Mi colección</a>
+                    <a href="Inditex.html#Nosotros">Nosotros</a>
+                </div>    
+            </div>
+
+            <div class="col-12 col-md-4">
+                <h3>Conecta con nosotros</h3>
+                <p>Instagram:
+                    <a href="https://www.instagram.com/ale.rjt/" target="_blank">@ale.rjt</a>
+                </p>
+                <p>Teléfono
+                    <a href="tel:+525549647650">55 4964 7650</a>
+                </p>
+                <a href="contacto.html">Contáctanos</a>
+            </div>
+        </div>
+        <hr>
+        <p class="text-center mb-0">© 2026 Vinyl Vibe. Todos los derechos reservados.</p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+    let carrito = [];
+    let errorAlmacenamiento = false;
+    try {
+        carrito = JSON.parse(localStorage.getItem("vinylCarrito")) || [];
+    } catch (error) {
+        errorAlmacenamiento = true;
+    }
+
+    function guardarCarrito() {
+
+        try {
+            localStorage.setItem("vinylCarrito", JSON.stringify(carrito));
+            return true;
+        } catch (error) {
+            alert("No se pudieron guardar los cambios.");
+            return false;
+        }
+
+    }
+
+    function mostrarCarrito() {
+
+        let contenedor = document.getElementById("productos-carrito");
+
+        contenedor.innerHTML = "";
+
+        if (errorAlmacenamiento) {
+
+            contenedor.innerHTML = `
+                <div class="coleccion-vacia">
+                    <h3>No pudimos cargar tu carrito</h3>
+                    <p>Revisa el almacenamiento de tu navegador.</p>
+                </div>
+            `;
+
+        } else if (carrito.length === 0) {
+
+            contenedor.innerHTML = `
+                <div class="coleccion-vacia">
+                    <h3>🛒</h3>
+                    <h4>Tu carrito está vacío</h4>
+                    <p>Tu próximo álbum favorito está esperando por ti.</p>
+                    <a href="catalogo.html" class="btn">
+                        Explorar catálogo
+                    </a>
+                </div>
+            `;
+
+        }
+
+        carrito.forEach(function(producto, indice) {
+
+            let tarjeta = document.createElement("div");
+
+            tarjeta.className = "producto-carrito";
+
+            tarjeta.innerHTML = `
+                <img>
+                <div class="flex-grow-1">
+                    <h3></h3>
+                    <p></p>
+                    <p></p>
+
+                    <div class="d-flex align-items-center flex-wrap gap-3">
+
+                        <div class="cantidad-carrito">
+                            <button type="button" onclick="cambiarCantidad(${indice}, -1)">−</button>
+                            <span>${producto.cantidad}</span>
+                            <button type="button" onclick="cambiarCantidad(${indice}, 1)">+</button>
+                        </div>
+
+                        <button class="eliminar-producto" type="button"
+                            onclick="eliminarProducto(${indice})">
+                            Eliminar
+                        </button>
+
+                    </div>
+                </div>
+            `;
+
+            tarjeta.querySelector("img").src = producto.imagen;
+            tarjeta.querySelector("img").alt = producto.artista;
+            tarjeta.querySelector("h3").textContent = producto.nombre;
+            tarjeta.querySelectorAll("p")[0].textContent = producto.artista + " - " + producto.tipo;
+            tarjeta.querySelectorAll("p")[1].textContent = "Precio: $" + producto.precio + " MXN";
+
+            contenedor.appendChild(tarjeta);
+
+        });
+
+        actualizarCarrito();
+
+    }
+
+    function cambiarCantidad(indice, cambio) {
+
+        let cantidadAnterior = carrito[indice].cantidad;
+
+        if (cantidadAnterior + cambio >= 1) {
+
+            carrito[indice].cantidad += cambio;
+
+            if (!guardarCarrito()) {
+                carrito[indice].cantidad = cantidadAnterior;
+            }
+
+            mostrarCarrito();
+
+        }
+
+    }
+
+    function eliminarProducto(indice) {
+
+        let eliminado = carrito.splice(indice, 1)[0];
+
+        if (!guardarCarrito()) {
+            carrito.splice(indice, 0, eliminado);
+        }
+
+        mostrarCarrito();
+
+    }
+
+    function actualizarCarrito() {
+
+        let cantidadTotal = 0;
+        let subtotal = 0;
+
+        carrito.forEach(function(producto) {
+
+            cantidadTotal += producto.cantidad;
+            subtotal += producto.precio * producto.cantidad;
+
+        });
+
+        document.getElementById("total-productos").innerText = cantidadTotal;
+
+        document.getElementById("subtotal").innerText =
+            "$" + subtotal.toLocaleString("es-MX") + " MXN";
+
+        document.getElementById("total-carrito").innerText =
+            "$" + subtotal.toLocaleString("es-MX") + " MXN";
+
+    }
+
+    mostrarCarrito();
+
+</script>
+<a href="https://wa.me/XXXXXXXXXXX?text=Hola%2C%20Vinyl%20Vibe.%20Me%20gustaría%20conocer%20la%20disponibilidad%20de%20sus%20vinilos%2C%20CDs%20y%20ediciones%20especiales."
+    class="btn btn-success whatsapp-flotante"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Contactar por WhatsApp">
+    WhatsApp
+</a>
+</body>
+</html>

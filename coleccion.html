@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi colección musical y favoritos | Vinyl Vibe</title>
+    <meta name="description" content="Crea y organiza tu colección musical en Vinyl Vibe. Guarda tus álbumes favoritos y reúne tus vinilos, CDs y ediciones especiales en un solo lugar.">
+    <meta name="author" content="Vinyl Vibe">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header>
+
+    
+        <div class="menu navbar navbar-expand-lg">
+
+        
+            <h1>
+        
+                <img src="imagen/logo-2.png" alt="Logo Vinyl Vibe">
+        
+                Vinyl Vibe
+        
+            </h1>
+
+        
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menuVinyl"
+                aria-controls="menuVinyl"
+                aria-expanded="false"
+                aria-label="Abrir menú">
+            <span class="navbar-toggler-icon"></span>
+
+         </button>
+         <nav class="collapse navbar-collapse" id="menuVinyl">
+
+            <a href="Inditex.html">Inicio</a>
+            <a href="catalogo.html">Catálogo</a>
+            <a href="coleccion.html">Mi colección ♡</a>
+            <a href="Inditex.html#Nosotros">Nosotros</a>
+            <a href="contacto.html">Contacto</a>
+            <a href="carrito.html">Mi carrito 🛒</a>
+
+         </nav>
+        </div>
+    </header>
+    
+    <main>
+        <section id="coleccion">
+            <h2>Mi colección</h2>
+            <h3>Tu música, tu historia.</h3>
+            <p>Guarda tus álbumes favoritos y organiza tu colección de vinilos, CDs y ediciones especiales en un solo lugar.</p>
+        </section>
+
+        <section id="estadisticas">
+        
+            <div class="row row-cols-1 row-cols-md-3 g-3 text-center">
+                <div class="col">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h3>♡</h3>
+                            <h2 id="total-favoritos">0</h2>
+                            <p>Favoritos</p>
+                        </div>
+                    </div>
+                </div>
+            
+                <div class="col">
+            
+                    <div class="card h-100">
+            
+                        <div class="card-body">
+                            <h3>♫</h3>
+                            <h2 id="total-albumes">0</h2>
+                            <p>Mis álbumes</p>
+                        </div>
+                    </div>
+                </div>
+
+            
+                <div class="col">
+                    <div class="card h-100">
+                        <div class="card-body">
+                            <h3>◎</h3>
+                            <h2 id="total-coleccion">0</h2>
+                            <p>Total de mi colección</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+   
+        <section id="buscador">
+
+   
+            <h2>Busca en tu colección</h2>
+             <div class="input-group">
+                <input type="text" id="buscar" class="form-control"
+                placeholder="Busca por artista o álbum..."
+                oninput="buscarColeccion()">
+                <button class="btn" onclick="buscarColeccion()">Buscar</button>
+            </div>
+
+    
+        <section id="favoritos">
+            <h2>Mis favoritos ♡</h2>
+            <p>La música que siempre quieres volver a escuchar.</p>
+            <div id="lista-favoritos"></div>
+        </section>
+
+        <section id="misalbumes">
+            <h2>Mis álbumes</h2>
+            <p>Una colección tan única como tus gustos musicales.</p>
+            <div id="lista-albumes"></div>
+        </section>
+       
+            <div class="coleccion-vacia">
+
+                <h3>◎</h3>
+                <h4>Tu colección empieza aquí</h4>
+                <p>Descubre nuevos álbumes y construye tu propia biblioteca musical.</p>
+                <a href="catalogo.html" class="btn">Explorar catálogo</a>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="row g-4">
+            <div class="col-12 col-md-4">
+                <h3 class="marca-footer">
+                    <img src="imagen/logo-2.png" alt="Logo Vinyl Vibe">
+                    Vinyl Vibe
+                </h3>
+                <p>Find your vibe, feel the music.</p>
+                <p>Un espacio donde la música y las emociones se encuentran.</p>
+            </div>
+            <div class="col-12 col-md-4">
+                <h3>Explora</h3>
+                <div class="d-flex flex-column">
+                    <a href="Inditex.html">Inicio</a>
+                    <a href="catalogo.html">Catálogo</a>
+                    <a href="coleccion.html">Mi colección</a>
+                    <a href="Inditex.html#Nosotros">Nosotros</a>
+                </div>
+            </div>
+            <div class="col-12 col-md-4">
+                <h3>Conecta con nosotros</h3>
+                <p>Instagram:
+                    <a href="https://www.instagram.com/ale.rjt/" target="_blank">@ale.rjt</a>
+                </p>
+                <p>Teléfono:
+                    <a href="tel:+525549647650">55 4964 7650</a>
+                </p>
+                <a href="contacto.html">Contáctanos</a>
+            </div>
+        </div>
+        <hr>
+        <p class="text-center mb-0">© 2026 Vinyl Vibe. Todos los derechos reservados.</p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+
+        let favoritos = [];
+        let misAlbumes = [];
+
+        function cargarFavoritos() {
+
+            try {
+                favoritos = JSON.parse(localStorage.getItem("vinylFavoritos")) || [];
+                mostrarFavoritos();
+            } catch (error) {
+                document.getElementById("lista-favoritos").textContent =
+                    "No pudimos cargar tus favoritos.";
+            }
+
+        }
+
+        function mostrarFavoritos() {
+
+            let contenedor = document.getElementById("lista-favoritos");
+            let busqueda = document.getElementById("buscar").value.toLowerCase().trim();
+
+            contenedor.innerHTML = "";
+
+            actualizarEstadisticas();
+
+            if (favoritos.length === 0) {
+
+                contenedor.innerHTML = `
+                    <div class="coleccion-vacia">
+                        <h3>♡</h3>
+                        <h4>Tus favoritos empiezan aquí</h4>
+                        <p>Guarda los álbumes que más te gustan.</p>
+                        <a href="catalogo.html" class="btn">Descubrir música</a>
+                    </div>
+                `;
+
+                return;
+
+            }
+
+            let fila = document.createElement("div");
+
+            fila.className = "row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4";
+
+            let encontrados = 0;
+
+            favoritos.forEach(function(producto, indice) {
+
+                let texto = (producto.nombre + " " + producto.artista + " " +
+                    producto.tipo).toLowerCase();
+
+                if (!texto.includes(busqueda)) {
+                    return;
+                }
+
+                encontrados++;
+
+                let tarjeta = document.createElement("div");
+
+                tarjeta.className = "col";
+
+                tarjeta.innerHTML = `
+                    <div class="card h-100">
+                        <img class="card-img-top">
+
+                        <div class="card-body">
+                            <h3 class="card-title"></h3>
+                            <p></p>
+                            <p></p>
+                            <p></p>
+
+                            <button class="btn w-100"
+                                onclick="agregarAlbum(${indice})">
+                                ♫ Añadir a mi colección
+                            </button>
+
+                            <button class="btn w-100"
+                                onclick="eliminarFavorito(${indice})">
+                                ♥ Quitar de favoritos
+                            </button>
+                        </div>
+                    </div>
+                `;
+
+                tarjeta.querySelector("img").src = producto.imagen;
+                tarjeta.querySelector("img").alt = producto.artista;
+                tarjeta.querySelector("h3").textContent = producto.nombre;
+                tarjeta.querySelectorAll("p")[0].textContent = producto.artista;
+                tarjeta.querySelectorAll("p")[1].textContent = producto.tipo;
+                tarjeta.querySelectorAll("p")[2].textContent =
+                    "Precio: $" + producto.precio + " MXN";
+
+                fila.appendChild(tarjeta);
+
+            });
+
+            if (encontrados === 0) {
+
+                contenedor.innerHTML = `
+                    <div class="coleccion-vacia">
+                        <h3>♡</h3>
+                        <h4>No encontramos resultados</h4>
+                        <p>Intenta buscar otro artista o álbum.</p>
+                    </div>
+                `;
+
+            } else {
+
+                contenedor.appendChild(fila);
+
+            }
+
+        }
+
+        function eliminarFavorito(indice) {
+
+            let nuevosFavoritos = favoritos.filter(function(producto, posicion) {
+                return posicion !== indice;
+            });
+
+            try {
+
+                localStorage.setItem("vinylFavoritos", JSON.stringify(nuevosFavoritos));
+                favoritos = nuevosFavoritos;
+                mostrarFavoritos();
+
+            } catch (error) {
+                alert("No se pudo eliminar el favorito.");
+            }
+
+        }
+
+        function cargarAlbumes() {
+
+            try {
+
+                misAlbumes = JSON.parse(localStorage.getItem("vinylAlbumes")) || [];
+                mostrarAlbumes();
+
+            } catch (error) {
+
+                document.getElementById("lista-albumes").textContent =
+                    "No pudimos cargar tus álbumes.";
+
+            }
+
+        }
+
+        function agregarAlbum(indice) {
+
+            let producto = favoritos[indice];
+
+            let existente = misAlbumes.some(function(album) {
+                return album.id === producto.id;
+            });
+
+            if (existente) {
+
+                alert("Este álbum ya forma parte de tu colección ♡");
+                return;
+
+            }
+
+            let nuevosAlbumes = [...misAlbumes, producto];
+
+            try {
+
+                localStorage.setItem("vinylAlbumes", JSON.stringify(nuevosAlbumes));
+                misAlbumes = nuevosAlbumes;
+                mostrarAlbumes();
+
+            } catch (error) {
+
+                alert("No se pudo guardar el álbum.");
+
+            }
+
+        }
+
+        function mostrarAlbumes() {
+
+            let contenedor = document.getElementById("lista-albumes");
+            let busqueda = document.getElementById("buscar").value.toLowerCase().trim();
+
+            contenedor.innerHTML = "";
+
+            actualizarEstadisticas();
+
+            if (misAlbumes.length === 0) {
+
+                contenedor.innerHTML = `
+                    <div class="coleccion-vacia">
+                        <h3>◎</h3>
+                        <h4>Tu colección empieza aquí</h4>
+                        <p>Descubre nuevos álbumes y construye tu propia biblioteca musical.</p>
+                        <a href="catalogo.html" class="btn">Explorar catálogo</a>
+                    </div>
+                `;
+
+                return;
+
+            }
+
+            let fila = document.createElement("div");
+
+            fila.className = "row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-4";
+
+            let encontrados = 0;
+
+            misAlbumes.forEach(function(producto, indice) {
+
+                let texto = (producto.nombre + " " + producto.artista + " " +
+                    producto.tipo).toLowerCase();
+
+                if (!texto.includes(busqueda)) {
+                    return;
+                }
+
+                encontrados++;
+
+                let tarjeta = document.createElement("div");
+
+                tarjeta.className = "col";
+
+                tarjeta.innerHTML = `
+                    <div class="card h-100">
+                        <img class="card-img-top">
+
+                        <div class="card-body">
+                            <h3 class="card-title"></h3>
+                            <p></p>
+                            <p></p>
+                            <p>✓ En mi colección</p>
+
+                            <button class="btn w-100"
+                                onclick="eliminarAlbum(${indice})">
+                                Quitar de mi colección
+                            </button>
+                        </div>
+                    </div>
+                `;
+
+                tarjeta.querySelector("img").src = producto.imagen;
+                tarjeta.querySelector("img").alt = producto.artista;
+                tarjeta.querySelector("h3").textContent = producto.nombre;
+                tarjeta.querySelectorAll("p")[0].textContent = producto.artista;
+                tarjeta.querySelectorAll("p")[1].textContent = producto.tipo;
+
+                fila.appendChild(tarjeta);
+
+            });
+
+            if (encontrados === 0) {
+
+                contenedor.innerHTML = `
+                    <div class="coleccion-vacia">
+                        <h3>♫</h3>
+                        <h4>No encontramos resultados</h4>
+                        <p>Intenta buscar otro artista o álbum.</p>
+                    </div>
+                `;
+
+            } else {
+
+                contenedor.appendChild(fila);
+
+            }
+
+        }
+
+        function eliminarAlbum(indice) {
+
+            let nuevosAlbumes = misAlbumes.filter(function(producto, posicion) {
+                return posicion !== indice;
+            });
+
+            try {
+
+                localStorage.setItem("vinylAlbumes", JSON.stringify(nuevosAlbumes));
+                misAlbumes = nuevosAlbumes;
+                mostrarAlbumes();
+
+            } catch (error) {
+
+                alert("No se pudo eliminar el álbum.");
+
+            }
+
+        }
+
+        function actualizarEstadisticas() {
+
+            let productosUnicos = new Set();
+
+            favoritos.forEach(function(producto) {
+                productosUnicos.add(producto.id);
+            });
+
+            misAlbumes.forEach(function(producto) {
+                productosUnicos.add(producto.id);
+            });
+
+            document.getElementById("total-favoritos").innerText = favoritos.length;
+            document.getElementById("total-albumes").innerText = misAlbumes.length;
+            document.getElementById("total-coleccion").innerText = productosUnicos.size;
+
+        }
+
+        function buscarColeccion() {
+
+            mostrarFavoritos();
+            mostrarAlbumes();
+
+        }
+
+        window.addEventListener("pageshow", function() {
+
+            cargarFavoritos();
+            cargarAlbumes();
+
+        });
+
+    </script>
+    <a href="https://wa.me/XXXXXXXXXXX?text=Hola%2C%20Vinyl%20Vibe.%20Me%20gustaría%20conocer%20la%20disponibilidad%20de%20sus%20vinilos%2C%20CDs%20y%20ediciones%20especiales."
+      class="btn btn-success whatsapp-flotante"
+      target="_blank"
+      rel="noopener noreferrer"
+     aria-label="Contactar por WhatsApp">
+     WhatsApp
+    </a>
+
+</body>
+</html>
